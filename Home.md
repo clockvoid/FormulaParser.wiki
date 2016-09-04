@@ -1,5 +1,5 @@
 # Welcome to the FormulaParser wiki!
-ここでは,READMEでは説明しきれないこのライブラリの使用について語ります.
+ここでは,[README](https://github.com/clockvoid/FormulaParser/blob/master/README.md)では説明しきれないこのライブラリの使用について語ります.
 
 ## 数値計算
 単位を入力せずに普通に四則演算を入力すると,ただの数値計算ができます.単位の出力もありません.
